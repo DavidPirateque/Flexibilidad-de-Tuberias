@@ -2,7 +2,7 @@
 
 Análisis de esfuerzos, desplazamientos y cargas en boquillas de la succión y la descarga de cuatro bombas de crudo, según ASME B31.3. Lo hicimos como caso de estudio del curso de flexibilidad y esfuerzos en tuberías de IDOM y la Universidad Nacional de Colombia, en noviembre de 2026.
 
-[**Abrir el visor 3D**](https://davidpirateque.github.io/Flexibilidad-de-Tuberias/) · [Ver la presentación](Presentacion.pdf)
+[**Abrir el visor 3D**](https://davidpirateque.github.io/Flexibilidad-de-Tuberias/) · [Leer el informe](Informe.pdf) · [Ver la presentación](Presentacion.pdf)
 
 [![Visor 3D con la línea de succión coloreada por esfuerzo de expansión](imagenes/visor.png)](https://davidpirateque.github.io/Flexibilidad-de-Tuberias/)
 
