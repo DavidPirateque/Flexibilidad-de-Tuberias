@@ -26,6 +26,10 @@ Los esfuerzos cumplen en los dos sistemas. En la succión mandan las boquillas: 
 
 ![Línea de descarga coloreada por esfuerzo de expansión](imagenes/descarga.png)
 
+### Cómo cambió entre entregas
+
+En la [primera entrega](Entrega-1/Presentacion.pdf) analizamos solo la succión, con 34 apoyos simples. Para la entrega final agregamos guías, topes de línea, láminas de PTFE y ramales de 8". El esfuerzo de expansión pasó del 25,3 % al 99,7 % del admisible: los soportes nuevos alinean la tubería, pero le restringen la dilatación.
+
 ## El modelo propio
 
 De la descarga solo teníamos el modelo y los desplazamientos de un caso de CAESAR II. Los demás casos los resolvimos con un modelo de vigas 3D que incluye los factores de intensificación de codos y tes, apoyos de una dirección, holguras y fricción. Al compararlo con CAESAR II:
@@ -39,6 +43,18 @@ De la descarga solo teníamos el modelo y los desplazamientos de un caso de CAES
 - En la descarga, la fuerza horizontal por componente llega a entre 100 y 108 % del valor de tabla de API 610. Falta confirmarlo en CAESAR II con los ejes de cada bomba.
 
 Es un ejercicio académico y no reemplaza un cálculo de ingeniería para construcción.
+
+## Contenido
+
+| Carpeta o archivo | Qué hay |
+| :-- | :-- |
+| [Informe.pdf](Informe.pdf) | Informe final, 21 de noviembre |
+| [Presentacion.pdf](Presentacion.pdf) | Diapositivas de la sustentación final, 21 de noviembre |
+| [Entrega-1](Entrega-1) | Diapositivas del 7 de noviembre y libro de Excel con el análisis de la succión |
+| [Modelo-CAESAR-II](Modelo-CAESAR-II) | Modelo de la succión y reportes exportados de CAESAR II |
+| [Normativa](Normativa) | Resumen de ASME B31.3, B31.4 y B31.8, cálculo de espesores y casos de carga |
+
+El modelo de la descarga lo entregó el curso, por eso no está aquí.
 
 ## Autores
 
